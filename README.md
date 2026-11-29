@@ -11,95 +11,96 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## STEP-2:  Select the Sketch Plane
- Select the TOP (XY) Plane
+## PROCEDURE:
+1.Open a new file and select the sketch icon 
 
-## STEP-3: Create a Sketch 
-1.  Select Sketch > Rectangle > Center Rectangle.
-2.  Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.  Click once to begin placing the rectangle.
-4.  Type the Tab button and enter the values 56 mm and 18mm for the width and height respectively.
-5.  Select Sketch > Arc > Center point arc.
-6.  Click again to place the value (Both end of the sketch). You should see the cursor snap to this location
-7.  Type the Tab button and enter the values R 18mm
-8.  Select Sketch > circle > Center point circle.
-9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
-10. Type the Tab button and enter the values dia 16mm
-11. Click again to place the sketch.
-12. Click Finish Sketch after completing.
+<img width="656" height="803" alt="Sketch" src="https://github.com/user-attachments/assets/a7bfe4a7-c04f-4c21-8ba6-8fc56be98b0b" />
 
-## STEP-4: Extrude Sketch in XY Plane
-1.	Select Extrude.
-2.	Select the sketch.
-3.	Click again to place the value.
-4.	Type in the value of 8mm. 
-5.	Press ENTER to accept the value.
+2.Create a sketch and draw two concentric circles with diameters of 16 mm and 36 mm.
 
-## STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
+<img width="983" height="562" alt="circle" src="https://github.com/user-attachments/assets/648aa0ae-0a30-4150-a145-69333a39a4b4" />
 
-## STEP-6: Select the Sketch Plane
-	Select the TOP SURFACE of the 3D block 
-  
-## STEP-7: Create a RECTANGLE 
-1.	Select Sketch > RECTANGLE  > CENTER RECTANGLE.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the RECTANGLE.
-4.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
-5.	Click again to place the RECTANGLE.
-6.	Click Finish Sketch after completing.
+3.Mesh the circle with the horizontal line at a distance of 28 mm using the Mesh tool.
 
-## STEP-8:  Extrude RECTANGLE 
-1.	Select Extrude.
-2.	Select the Rectangle sketch.
-3.	Click again to place the value.
-4.	Type in the value of 32mm. 
-5.	Press ENTER to accept the value.
+<img width="447" height="412" alt="mesh" src="https://github.com/user-attachments/assets/9d0cdeb5-b277-48d5-aa5e-081525a0e60e" />
 
-## STEP-9: Create a TRIANGLE 
-1.	Select Sketch > TRIANGLE > CENTER TRIANGLE .
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the TRIANGLE.
-4.	Type the Tab button and enter the values 32mm and 12mm for the width and height respectively
-5.	Click again to place the TRIANGLE.
-6.	Click Finish Sketch after completing.
+4.Draw a vertical centerline of any length from the origin.
 
-## STEP-10:  Extrude TRIANGLE
-1.	Select Extrude.
-2.	Select the TRIANGLE sketch.
-3.	Click again to place the value.
-4.	Type in the value of 6mm in both direction option. 
-5.	Press ENTER to accept the value.
+<img width="686" height="567" alt="lines" src="https://github.com/user-attachments/assets/153f535d-80be-4bd5-a267-da581de0bf38" />
 
-## STEP-11: Create a PENTAGON 
-1.	Select Sketch > polygon > circumscribed polygon.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the polygon.
-4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
-5.	Click again to place the polygon.
-6.	Click Finish Sketch after completing.
+5.Mirror the circles to the other side across that vertical centerline using the Mirror tool.
 
-## STEP-12: Extrude PENTAGON
-1.	Select Extrude.
-2.	Select the PENTAGON sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm. 
-5.	Press ENTER to accept the value.
+<img width="492" height="348" alt="mirror" src="https://github.com/user-attachments/assets/81f38e52-48a2-4e12-9e23-eaa0a45c5ca1" />
 
-## STEP-13: Create a CIRCLE 
-1.	Select Sketch > CIRCLE > CENTER CIRCLE.
-2.	Now hover over the origin (Pentagan end side) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the CIRCLE.
-4.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
-5.	Click again to place the circle.
-6.	Click Finish Sketch after completing.
 
-## STEP-14:  Extrude CIRCLE 
-1.	Select Extrude.
-2.	Select the pentogan sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm on both side. 
-5.	Press ENTER to accept the value.
+6.Draw two horizontal lines connecting both outer circles.
+
+<img width="686" height="567" alt="lines" src="https://github.com/user-attachments/assets/ba6de4c3-64a9-4a5f-9c60-62865d64a085" />
+
+7.Apply the Tangent constraint to join the horizontal lines smoothly to the outer circles.
+
+<img width="737" height="492" alt="tangent " src="https://github.com/user-attachments/assets/e790238b-bf55-4209-b06e-36dbe3d29634" />
+
+8.Trim the unwanted parts using the Trim tool.
+
+<img width="627" height="337" alt="trim" src="https://github.com/user-attachments/assets/ffb485d2-081a-41d6-9abf-9056fc7867e2" />
+
+
+9.Click Finish Sketch to exit sketch mode.
+<img width="495" height="303" alt="finish sketch" src="https://github.com/user-attachments/assets/2bd03e2d-4c94-4300-a43f-f7ef8080f3cb" />
+
+
+10.Extrude the profile to a distance of 8 mm using the Extrude tool.
+
+<img width="501" height="718" alt="extrude" src="https://github.com/user-attachments/assets/18716288-25f9-4167-ac65-aa3297599ef5" />
+
+
+11.Create a new sketch on the top face of the 3D model, select the Top view, and draw a rectangle with a length of 40 mm and a breadth of 10 mm.
+
+
+
+12.Mesh the vertical line with the origin line at a distance of 20 mm.
+
+<img width="447" height="412" alt="mesh" src="https://github.com/user-attachments/assets/373875ce-b886-4bfd-bb0d-7ee7a3245bf3" />
+
+13.Click Finish Sketch to exit sketch mode.
+
+
+14.Extrude the rectangle to a distance of 32 mm using the Extrude tool.
+
+
+15.Create a new sketch, select the Top view, and draw concentric circles with diameters of 20 mm and 30 mm at a distance from the 3D  model
+
+<img width="983" height="562" alt="circle" src="https://github.com/user-attachments/assets/237cda2f-e2eb-4443-87d8-e90fc9ac41a7" />
+
+16.Draw two lines from the top two points of the rectangular model, connect them to the circle, and trim the unwanted parts using the Trim tool.
+<img width="686" height="567" alt="lines" src="https://github.com/user-attachments/assets/0c912aee-1cea-4043-9856-8d8b9f582697" />
+
+17.Click Finish Sketch to exit sketch mode.
+
+
+18.Extrude the profile to a distance of -10 mm using the Extrude tool.
+
+
+19.Create a new sketch, select the Top view, and draw concentric circles with diameters of 20 mm and 30 mm.
+<img width="983" height="562" alt="circle" src="https://github.com/user-attachments/assets/4579f217-31e2-44c1-bddb-d4a13dd742a8" />
+
+20.Extrude the profile to a distance of 10 mm using the Extrude tool.
+
+21.Create a new sketch on the right view plane and draw a line connecting the top and bottom points of the 3D model.
+<img width="686" height="567" alt="lines" src="https://github.com/user-attachments/assets/9ab25df0-7ee3-4897-ba80-e2dca1180549" />
+
+22.Create a 12 mm rib along that line using the Rib tool.
+
+<img width="645" height="625" alt="rib" src="https://github.com/user-attachments/assets/14555e5d-6f88-444b-9767-2719f1678170" />
+
+23.After finishing the sketch switch to drawing mode to plot th sketch in ISO standard 
+
+24.Then choose the manual option 
+
+25.Add diameter, radius, linear, and all remaining dimensions to the drawing.
+
+
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
