@@ -44,7 +44,11 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 8.Trim the unwanted parts using the Trim tool.
 <img width="627" height="337" alt="trim" src="https://github.com/user-attachments/assets/ffb485d2-081a-41d6-9abf-9056fc7867e2" />
 
+
+
 9.Click Finish Sketch to exit sketch mode.
+
+
 <img width="495" height="303" alt="finish sketch" src="https://github.com/user-attachments/assets/2bd03e2d-4c94-4300-a43f-f7ef8080f3cb" />
 
 
@@ -69,9 +73,17 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 15.Create a new sketch, select the Top view, and draw concentric circles with diameters of 20 mm and 30 mm at a distance from the 3D  model
 
+
+
+
 <img width="983" height="562" alt="circle" src="https://github.com/user-attachments/assets/237cda2f-e2eb-4443-87d8-e90fc9ac41a7" />
 
+
+
 16.Draw two lines from the top two points of the rectangular model, connect them to the circle, and trim the unwanted parts using the Trim tool.
+
+
+
 <img width="686" height="567" alt="lines" src="https://github.com/user-attachments/assets/0c912aee-1cea-4043-9856-8d8b9f582697" />
 
 17.Click Finish Sketch to exit sketch mode.
@@ -81,6 +93,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 
 19.Create a new sketch, select the Top view, and draw concentric circles with diameters of 20 mm and 30 mm.
+
+
 <img width="983" height="562" alt="circle" src="https://github.com/user-attachments/assets/4579f217-31e2-44c1-bddb-d4a13dd742a8" />
 
 20.Extrude the profile to a distance of 10 mm using the Extrude tool.
