@@ -42,19 +42,20 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 <img width="447" height="412" alt="tangent " src="https://github.com/user-attachments/assets/e790238b-bf55-4209-b06e-36dbe3d29634" />
 
 8.Trim the unwanted parts using the Trim tool.
-<img width="627" height="337" alt="trim" src="https://github.com/user-attachments/assets/ffb485d2-081a-41d6-9abf-9056fc7867e2" />
+
+<img width="447" height="412" alt="trim" src="https://github.com/user-attachments/assets/ffb485d2-081a-41d6-9abf-9056fc7867e2" />
 
 
 
 9.Click Finish Sketch to exit sketch mode.
 
 
-<img width="495" height="303" alt="finish sketch" src="https://github.com/user-attachments/assets/2bd03e2d-4c94-4300-a43f-f7ef8080f3cb" />
+<img width="447" height="412" alt="finish sketch" src="https://github.com/user-attachments/assets/2bd03e2d-4c94-4300-a43f-f7ef8080f3cb" />
 
 
 10.Extrude the profile to a distance of 8 mm using the Extrude tool.
 
-<img width="501" height="718" alt="extrude" src="https://github.com/user-attachments/assets/18716288-25f9-4167-ac65-aa3297599ef5" />
+<img width="447" height="412" alt="extrude" src="https://github.com/user-attachments/assets/18716288-25f9-4167-ac65-aa3297599ef5" />
 
 
 11.Create a new sketch on the top face of the 3D model, select the Top view, and draw a rectangle with a length of 40 mm and a breadth of 10 mm.
@@ -76,7 +77,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 
 
-<img width="983" height="562" alt="circle" src="https://github.com/user-attachments/assets/237cda2f-e2eb-4443-87d8-e90fc9ac41a7" />
+<img width="447" height="412" alt="circle" src="https://github.com/user-attachments/assets/237cda2f-e2eb-4443-87d8-e90fc9ac41a7" />
 
 
 
@@ -84,7 +85,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 
 
-<img width="686" height="567" alt="lines" src="https://github.com/user-attachments/assets/0c912aee-1cea-4043-9856-8d8b9f582697" />
+<img width="447" height="412" alt="lines" src="https://github.com/user-attachments/assets/0c912aee-1cea-4043-9856-8d8b9f582697" />
 
 17.Click Finish Sketch to exit sketch mode.
 
@@ -95,7 +96,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 19.Create a new sketch, select the Top view, and draw concentric circles with diameters of 20 mm and 30 mm.
 
 
-<img width="983" height="562" alt="circle" src="https://github.com/user-attachments/assets/4579f217-31e2-44c1-bddb-d4a13dd742a8" />
+<img width="447" height="412" alt="circle" src="https://github.com/user-attachments/assets/4579f217-31e2-44c1-bddb-d4a13dd742a8" />
 
 20.Extrude the profile to a distance of 10 mm using the Extrude tool.
 
@@ -104,7 +105,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 22.Create a 12 mm rib along that line using the Rib tool.
 
-<img width="645" height="625" alt="rib" src="https://github.com/user-attachments/assets/14555e5d-6f88-444b-9767-2719f1678170" />
+<img width="447" height="412" alt="rib" src="https://github.com/user-attachments/assets/14555e5d-6f88-444b-9767-2719f1678170" />
 
 23.After finishing the sketch switch to drawing mode to plot th sketch in ISO standard 
 
@@ -118,7 +119,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
 Output:
-<img width="982" height="697" alt="Screenshot 2026-11-29 210126" src="https://github.com/user-attachments/assets/59e55a81-32c1-4068-b7fb-114d46bc3538" />
+<img width="460" height="434" alt="Screenshot 2026-11-29 210126" src="https://github.com/user-attachments/assets/59e55a81-32c1-4068-b7fb-114d46bc3538" />
 
 ## RESULT: 
 Thus, the 3D model is created from given isometric drawing.
