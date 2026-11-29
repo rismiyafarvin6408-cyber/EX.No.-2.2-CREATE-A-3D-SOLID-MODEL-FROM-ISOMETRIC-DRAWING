@@ -42,9 +42,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 <img width="737" height="492" alt="tangent " src="https://github.com/user-attachments/assets/e790238b-bf55-4209-b06e-36dbe3d29634" />
 
 8.Trim the unwanted parts using the Trim tool.
-
 <img width="627" height="337" alt="trim" src="https://github.com/user-attachments/assets/ffb485d2-081a-41d6-9abf-9056fc7867e2" />
-
 
 9.Click Finish Sketch to exit sketch mode.
 <img width="495" height="303" alt="finish sketch" src="https://github.com/user-attachments/assets/2bd03e2d-4c94-4300-a43f-f7ef8080f3cb" />
