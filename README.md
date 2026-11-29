@@ -101,7 +101,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 20.Extrude the profile to a distance of 10 mm using the Extrude tool.
 
 21.Create a new sketch on the right view plane and draw a line connecting the top and bottom points of the 3D model.
-<img width="686" height="567" alt="lines" src="https://github.com/user-attachments/assets/9ab25df0-7ee3-4897-ba80-e2dca1180549" />
+<img width="447" height="412" alt="lines" src="https://github.com/user-attachments/assets/9ab25df0-7ee3-4897-ba80-e2dca1180549" />
 
 22.Create a 12 mm rib along that line using the Rib tool.
 
@@ -119,6 +119,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
 Output:
+
 <img width="460" height="434" alt="Screenshot 2026-11-29 210126" src="https://github.com/user-attachments/assets/59e55a81-32c1-4068-b7fb-114d46bc3538" />
 
 ## RESULT: 
