@@ -14,11 +14,11 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 ## PROCEDURE:
 1.Open a new file and select the sketch icon 
 
-<img width="447" height="803" alt="Sketch" src="https://github.com/user-attachments/assets/a7bfe4a7-c04f-4c21-8ba6-8fc56be98b0b" />
+<img width="447" height="412" alt="Sketch" src="https://github.com/user-attachments/assets/a7bfe4a7-c04f-4c21-8ba6-8fc56be98b0b" />
 
 2.Create a sketch and draw two concentric circles with diameters of 16 mm and 36 mm.
 
-<img width="983" height="562" alt="circle" src="https://github.com/user-attachments/assets/648aa0ae-0a30-4150-a145-69333a39a4b4" />
+<img width="447" height="412" alt="circle" src="https://github.com/user-attachments/assets/648aa0ae-0a30-4150-a145-69333a39a4b4" />
 
 3.Mesh the circle with the horizontal line at a distance of 28 mm using the Mesh tool.
 
@@ -26,20 +26,20 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 4.Draw a vertical centerline of any length from the origin.
 
-<img width="686" height="567" alt="lines" src="https://github.com/user-attachments/assets/153f535d-80be-4bd5-a267-da581de0bf38" />
+<img width="447" height="412" alt="lines" src="https://github.com/user-attachments/assets/153f535d-80be-4bd5-a267-da581de0bf38" />
 
 5.Mirror the circles to the other side across that vertical centerline using the Mirror tool.
 
-<img width="492" height="348" alt="mirror" src="https://github.com/user-attachments/assets/81f38e52-48a2-4e12-9e23-eaa0a45c5ca1" />
+<img width="447" height="412" alt="mirror" src="https://github.com/user-attachments/assets/81f38e52-48a2-4e12-9e23-eaa0a45c5ca1" />
 
 
 6.Draw two horizontal lines connecting both outer circles.
 
-<img width="686" height="567" alt="lines" src="https://github.com/user-attachments/assets/ba6de4c3-64a9-4a5f-9c60-62865d64a085" />
+<img width="447" height="412" alt="lines" src="https://github.com/user-attachments/assets/ba6de4c3-64a9-4a5f-9c60-62865d64a085" />
 
 7.Apply the Tangent constraint to join the horizontal lines smoothly to the outer circles.
 
-<img width="737" height="492" alt="tangent " src="https://github.com/user-attachments/assets/e790238b-bf55-4209-b06e-36dbe3d29634" />
+<img width="447" height="412" alt="tangent " src="https://github.com/user-attachments/assets/e790238b-bf55-4209-b06e-36dbe3d29634" />
 
 8.Trim the unwanted parts using the Trim tool.
 <img width="627" height="337" alt="trim" src="https://github.com/user-attachments/assets/ffb485d2-081a-41d6-9abf-9056fc7867e2" />
