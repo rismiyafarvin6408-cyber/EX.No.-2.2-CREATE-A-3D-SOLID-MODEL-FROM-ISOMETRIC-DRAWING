@@ -14,7 +14,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 ## PROCEDURE:
 1.Open a new file and select the sketch icon 
 
-<img width="656" height="803" alt="Sketch" src="https://github.com/user-attachments/assets/a7bfe4a7-c04f-4c21-8ba6-8fc56be98b0b" />
+<img width="447" height="803" alt="Sketch" src="https://github.com/user-attachments/assets/a7bfe4a7-c04f-4c21-8ba6-8fc56be98b0b" />
 
 2.Create a sketch and draw two concentric circles with diameters of 16 mm and 36 mm.
 
